@@ -71,8 +71,8 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
-| v9.\*.\* | v9.\*.\* | ✅ |
-| v8.\*.\* | v8.\*.\* | On demand |
+| v9.\*.\*       | v9.\*.\*                | ✅         |
+| v8.\*.\*       | v8.\*.\*                | On demand  |
 | v7.\*.\*       | v7.\*.\*                | On demand  |
 | v6.\*.\*       | v6.\*.\*                | On demand  |
 
