@@ -18,7 +18,7 @@ import org.json.JSONObject;
 @CapacitorPlugin(name = "WebViewCrash")
 public class WebViewCrashPlugin extends Plugin {
 
-    private final String pluginVersion = "9.0.0";
+    private final String pluginVersion = "9.1.0";
     private final WebViewCrash implementation = new WebViewCrash();
     private final Set<String> dispatchedPendingEvents = new HashSet<>();
     private WebViewCrash.RestartOptions restartOptions = new WebViewCrash.RestartOptions(true, 0, null, 0);
