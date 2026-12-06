@@ -166,8 +166,10 @@ export interface WebViewCrashPlugin {
   /**
    * Get the native Capacitor plugin version.
    *
+   * On web, resolves with `{ version: 'web' }`.
+   *
    * @returns Promise that resolves with the plugin version
-   * @since 9.0.0
+   * @since 9.1.0
    */
   getPluginVersion(): Promise<{ version: string }>;
 }
