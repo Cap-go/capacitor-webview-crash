@@ -32,6 +32,10 @@ export class WebViewCrashWeb extends WebPlugin implements WebViewCrashPlugin {
     return { value };
   }
 
+  async getPluginVersion(): Promise<{ version: string }> {
+    return { version: 'web' };
+  }
+
   async addListener(eventName: string, listenerFunc: (...args: any[]) => any): Promise<PluginListenerHandle> {
     const handle = await super.addListener(eventName, listenerFunc);
     if (eventName === WebViewCrashWeb.crashEventName || eventName === WebViewCrashWeb.restartEventName) {

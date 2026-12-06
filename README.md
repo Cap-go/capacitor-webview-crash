@@ -212,6 +212,7 @@ export interface WebViewCrashPluginConfig {
 - [`restartWebView()`](#restartwebview)
 - [`addListener('webViewRestoredAfterCrash' | 'webViewRestoredAfterRestart', ...)`](#addlistenerwebviewrestoredaftercrash--webviewrestoredafterrestart-)
 - [`removeAllListeners()`](#removealllisteners)
+- [`getPluginVersion()`](#getpluginversion)
 - [Interfaces](#interfaces)
 - [Type Aliases](#type-aliases)
 
@@ -295,6 +296,20 @@ removeAllListeners() => Promise<void>
 ```
 
 Removes all plugin listeners.
+
+---
+
+### getPluginVersion()
+
+```typescript
+getPluginVersion() => Promise<{ version: string; }>
+```
+
+Get the native Capacitor plugin version.
+
+**Returns:** <code>Promise&lt;{ version: string; }&gt;</code>
+
+**Since:** 9.0.0
 
 ---
 
