@@ -7,6 +7,6 @@ final class WebViewCrashPluginTests: XCTestCase {
 
         XCTAssertEqual(plugin.identifier, "WebViewCrashPlugin")
         XCTAssertEqual(plugin.jsName, "WebViewCrash")
-        XCTAssertEqual(plugin.pluginMethods.count, 3)
+        XCTAssertEqual(plugin.pluginMethods.count, 5)
     }
 }

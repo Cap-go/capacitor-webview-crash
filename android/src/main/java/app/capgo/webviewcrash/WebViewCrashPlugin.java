@@ -18,6 +18,7 @@ import org.json.JSONObject;
 @CapacitorPlugin(name = "WebViewCrash")
 public class WebViewCrashPlugin extends Plugin {
 
+    private final String pluginVersion = "9.0.0";
     private final WebViewCrash implementation = new WebViewCrash();
     private final Set<String> dispatchedPendingEvents = new HashSet<>();
     private WebViewCrash.RestartOptions restartOptions = new WebViewCrash.RestartOptions(true, 0, null, 0);
@@ -131,6 +132,17 @@ public class WebViewCrashPlugin extends Plugin {
         call.resolve(result);
 
         restartWebView(0);
+    }
+
+    @PluginMethod
+    public void getPluginVersion(final PluginCall call) {
+        try {
+            final JSObject ret = new JSObject();
+            ret.put("version", this.pluginVersion);
+            call.resolve(ret);
+        } catch (final Exception e) {
+            call.reject("Could not get plugin version", e);
+        }
     }
 
     private void dispatchPendingCrashIfNeeded(String eventName) {

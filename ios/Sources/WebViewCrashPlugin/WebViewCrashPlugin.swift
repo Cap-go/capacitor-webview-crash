@@ -10,8 +10,11 @@ public class WebViewCrashPlugin: CAPPlugin, CAPBridgedPlugin {
         CAPPluginMethod(name: "getPendingCrashInfo", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "clearPendingCrashInfo", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "simulateCrashRecovery", returnType: CAPPluginReturnPromise),
-        CAPPluginMethod(name: "restartWebView", returnType: CAPPluginReturnPromise)
+        CAPPluginMethod(name: "restartWebView", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "getPluginVersion", returnType: CAPPluginReturnPromise)
     ]
+
+    private let pluginVersion: String = "9.0.0"
 
     private var dispatchedPendingEvents = Set<String>()
     private var restartOptions = WebViewCrashRestartOptions()
@@ -83,6 +86,10 @@ public class WebViewCrashPlugin: CAPPlugin, CAPBridgedPlugin {
         DispatchQueue.main.async { [weak self] in
             _ = self?.recreateBridgeWebView()
         }
+    }
+
+    @objc func getPluginVersion(_ call: CAPPluginCall) {
+        call.resolve(["version": self.pluginVersion])
     }
 
     private func dispatchPendingCrashIfNeeded(eventName: String) {
