@@ -202,8 +202,6 @@ export interface WebViewCrashPluginConfig {
 - [Getting started guide](https://capgo.app/docs/plugins/webview-crash/getting-started/)
 - [Example app](./example-app)
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -213,6 +211,8 @@ export interface WebViewCrashPluginConfig {
 - [`@capgo/capacitor-webview-version-checker`](https://github.com/Cap-go/capacitor-webview-version-checker) ([docs](https://capgo.app/docs/plugins/webview-version-checker/)) — Checks Android System WebView version against minimum requirements and presents native update prompts to Google Play. Prevents compatibility crashes from old Android WebViews before they happen.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
