@@ -204,6 +204,16 @@ export interface WebViewCrashPluginConfig {
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-webview-guardian`](https://github.com/Cap-go/capacitor-webview-guardian) ([docs](https://capgo.app/docs/plugins/webview-guardian/)) — Detects silent OS background WebView termination on foreground resume via heartbeat probes and automatically relaunches the WebView. Handles silent OS background kills; pair with `capacitor-webview-crash` for active render crashes.
+- [`@capgo/capacitor-webview-version-checker`](https://github.com/Cap-go/capacitor-webview-version-checker) ([docs](https://capgo.app/docs/plugins/webview-version-checker/)) — Checks Android System WebView version against minimum requirements and presents native update prompts to Google Play. Prevents compatibility crashes from old Android WebViews before they happen.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 - [`getPendingCrashInfo()`](#getpendingcrashinfo)
