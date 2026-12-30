@@ -14,7 +14,7 @@ public class WebViewCrashPlugin: CAPPlugin, CAPBridgedPlugin {
         CAPPluginMethod(name: "getPluginVersion", returnType: CAPPluginReturnPromise)
     ]
 
-    private let pluginVersion: String = "9.1.0"
+    private let pluginVersion: String = "9.1.1"
 
     private var dispatchedPendingEvents = Set<String>()
     private var restartOptions = WebViewCrashRestartOptions()
